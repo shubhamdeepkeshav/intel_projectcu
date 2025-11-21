@@ -1,0 +1,18 @@
+[
+  {
+    "id": "admin-1761504340620",
+    "name": "Admin",
+    "email": "admin@suraksha.com",
+    "password": "admin123",
+    "is_admin": true,
+    "created_on": "2025-10-26T18:45:40.620Z"
+  },
+  {
+    "id": "u-1761504910979",
+    "name": "Raanjha Bhardwaj",
+    "email": "24mca20338@cuchd.in",
+    "password": "Kunal@123",
+    "is_admin": false,
+    "created_on": "2025-10-26T18:55:10.979Z"
+  }
+]
